@@ -15,9 +15,6 @@ cd supabase/docker
 ## Copy the fake env vars
 cp .env.example .env
 
-## Start
-docker compose up
-
 # Gestion des credentials supabase en local
 
 ## Génération du JWT
@@ -34,6 +31,10 @@ et copier coller chaque token généré dans le fichier
 Faire la même chose dans volumes/api/kong.yml
 
 # Import du dump de prod
+
+# Démarrage de l'environnement local
+
+docker compose up
 
 
 
