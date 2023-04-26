@@ -6,6 +6,6 @@
 
 ## Branche de ticket:
 
-**Format:** US/description-courte-du-ticket
+**Format:** US/description_courte_du_ticket
 
 **Exemple:** US1/creer_page_liste_des_interventions
