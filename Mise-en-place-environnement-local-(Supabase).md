@@ -22,8 +22,11 @@ cp .env.example .env
 https://supabase.com/docs/guides/self-hosting#api-keys
 
 Dans le .env, remplacer les valeurs suivantes :
+ - JWT secret
  - ANON_KEY
  - SERVICE_ROLE_KEY
+
+Pour JWT, prendre celui généré par le lien
 
 Pour cela, cliquer sur "Generate JWT", une fois pour ANON_KEY, une fois pour SERVICE_ROLE_KEY
 et copier coller chaque token généré dans le fichier
