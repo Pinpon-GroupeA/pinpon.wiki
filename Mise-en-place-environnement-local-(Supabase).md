@@ -35,6 +35,11 @@ Faire la même chose dans volumes/api/kong.yml
 
 # Import du dump de prod
 
+- Installer Postgres 15
+- Télécharger l'export de la base sur Discord
+- Se positionner dans le dossier où le fichier s'est téléchargé
+- Dans un terminal: ``
+
 # Démarrage de l'environnement local
 
 docker compose up
