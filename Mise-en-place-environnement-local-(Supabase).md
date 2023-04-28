@@ -33,16 +33,20 @@ et copier coller chaque token généré dans le fichier
 
 Faire la même chose dans volumes/api/kong.yml
 
-# Import du dump de prod
-
-- Installer Postgres 15
-- Télécharger l'export de la base sur Discord
-- Se positionner dans le dossier où le fichier s'est téléchargé
-- Dans un terminal: ``
-
 # Démarrage de l'environnement local
 
 docker compose up
+
+# Import du dump de prod
+
+- Télécharger l'export de la base sur Discord
+- Se positionner dans le dossier où le fichier s'est téléchargé
+- Dans un terminal: `docker cp db.sql <id_du_container_postgres>:/var/lib/postgresql/data`
+- ` docker exec -it <id_du_container_postgres> /bin/bash`
+- ` cd /var/lib/postgresql/data`
+- ` psql -h localhost -p 5432 -d postgres -U postgres -f db.sql`
+
+
 
 
 
