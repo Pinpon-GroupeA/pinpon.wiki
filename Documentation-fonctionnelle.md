@@ -29,10 +29,10 @@
 #### 1.2.3. Fonctionnalités
 | id   | champ actionnable | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
-|      | btn_crea_inter               | clic   | (Pour CODIS)            |
-|      | bloc(lieu, type_inter, date) | passif | (Pour CODIS)            |
-|      | bloc(lieu, type_inter, date) | passif | (Pour CODIS)            |
+| 1     | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
+| 2     | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
+| 3     | bloc(lieu, type_inter, date) | clic | En tant que CODIS, affiche les demandes en cours sur l'intervention            |
+| 4     | bloc(lieu, type_inter, date) | passif | En tant que CODIS, affiche si des demandes existent pour cette intervention            |
 
 ## 2. Côté COS
 
