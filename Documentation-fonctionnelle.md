@@ -29,10 +29,10 @@
 #### 1.2.3. Fonctionnalités
 | id   | champ actionnable | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| redirection    | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
-|    | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
-| 3     | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes en cours sont affiché en noir et celle sans demande en gris  |
-| 4     | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes sont affichées en priorité   |
+| direct_inter  | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
+| crea_inter   | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
+| mise_evid_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes en cours sont affiché en noir et celle sans demande en gris  |
+| prio_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes sont affichées en priorité   |
 
 ## 2. Côté COS
 
@@ -42,15 +42,13 @@
 #### 2.1.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |  bloc couleurs type d'information    |   N/A      |   liste (icon/png)   |      affiche la liste des couleurs     |   N/A     |
-| 2     | bloc liste symbole     |     N/A    |  liste (icon/png)    |   affiche la liste des type de symbole     |   N/A      |
-| 3     | navigation bar     |    bar de navigation     | navigationBar     |     affiche l'ensemble des pages disponibles auquel on peut accéder    |    N/A    |
-| 4     |   carte   |   carte    |  map  |      affiche la carte des opérations       |    N/A    |
-| 3     |      |         |      |             |        |
+| 1     | couleurs | type : |   liste (icon/png)   |      affiche la liste des couleurs     | cliquable     |
+| 2     | symboles |     N/A    |  liste (icon/png)    |   affiche la liste des type de symbole     | cliquable      |
+| 3     | carte    |   N/A    |  map  |      affiche la carte des opérations       |    N/A    |
+| 4     |      |         |      |             |        |
 #### 2.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|   1   |      bar de navigation     |     click        |       Redirige vers les pages associées, respectivement la page carte (page par défaut), la page des moyens la page du drone et la page des vidéos. La page d'information n'existe pas pour le moment    |
 |   2   |   bloc couleurs type d'information            |   click         |      Permet de sélectionner une couleur afin de désigner un type de problème |
 |   3   |  bloc symbole         |    drag and drop        |      permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
 |  4  |  carte         |    passive       | La carte affiche sous forme de point bleu les accès d'eau |
