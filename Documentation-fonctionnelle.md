@@ -29,10 +29,10 @@
 #### 1.2.3. Fonctionnalités
 | id   | champ actionnable | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| 1     | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
-| 2     | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
-| 3     | bloc(lieu, type_inter, date) | clic | En tant que CODIS, affiche les demandes en cours sur l'intervention            |
-| 4     | bloc(lieu, type_inter, date) | passif | En tant que CODIS, affiche si des demandes existent pour cette intervention            |
+| redirection    | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
+|    | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
+| 3     | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes en cours sont affiché en noir et celle sans demande en gris  |
+| 4     | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes sont affichées en priorité   |
 
 ## 2. Côté COS
 
@@ -42,8 +42,10 @@
 #### 2.1.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
+| 1     |  bloc couleurs type d'information    |   N/A      |   liste (icon/png)   |      affiche la liste des couleurs     |   N/A     |
+| 2     | liste symbole     |     N/A    |  liste (icon/png)    |   affiche la liste des type de symbole     |   N/A      |
+| 3     | navigation bar     |    bar de navigation     | navigationBar     |     affiche l'ensemble des pages disponibles auquel on peut accéder    |    N/A    |
+| 4     |   carte   |   carte    |      |             |        |
 | 3     |      |         |      |             |        |
 #### 2.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
