@@ -22,15 +22,17 @@
 #### 1.2.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     | lieu       | N/A | texte        | adresse ou coordonnée de l'intervention | N/A       |
+| 2     | type_inter | N/A | liste(texte) | type de l'intervention (INC=incendit (texte en rouge) ou SAP=secours à personne (texte en vert)) | N/A       |
+| 3     | date       | N/A | date         | date de la création de l'intervention            | N/A       |
+| 4     | btn_crea_inter | (+) | bouton   | (Pour CODIS) bouton permettant de créer de nouvelles interventions | cliquable |
 #### 1.2.3. Fonctionnalités
 | id   | champ actionnable | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+|      | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
+|      | btn_crea_inter               | clic   | (Pour CODIS)            |
+|      | bloc(lieu, type_inter, date) | passif | (Pour CODIS)            |
+|      | bloc(lieu, type_inter, date) | passif | (Pour CODIS)            |
 
 ## 2. Côté COS
 
