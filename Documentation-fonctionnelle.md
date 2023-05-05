@@ -43,14 +43,16 @@
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
 | 1     | couleurs | type : |   liste (icon/png)   |      affiche la liste des couleurs     | cliquable     |
-| 2     | symboles |     N/A    |  liste (icon/png)    |   affiche la liste des type de symbole     | cliquable      |
+| 2     | crm |     N/A    |  liste (icon/png)    |   affiche la liste des symboles lié au CRM     | cliquable      |
+| 2     | sources |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les sources    | cliquable      |
+| 2     | moyens |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les moyens     | cliquable      |
 | 3     | carte    |   N/A    |  map  |      affiche la carte des opérations       |    N/A    |
-| 4     |      |         |      |             |        |
+
 #### 2.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|   2   |   bloc couleurs type d'information            |   click         |      Permet de sélectionner une couleur afin de désigner un type de problème |
-|   3   |  bloc symbole         |    drag and drop        |      permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
+|   2   |   couleurs            |   clic         |      Permet de sélectionner une couleur afin de désigner un type de problème |
+|   3   |  bloc(crm,sources,moyens)         |    drag and drop        |      permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
 |  4  |  carte         |    passive       | La carte affiche sous forme de point bleu les accès d'eau |
 |   5   |  carte         |    passive       |   Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. (A VOIR, pour l'instant rafraîchissement pas prévu)   |
 |   6  |  carte         |    passive       |   Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
@@ -64,9 +66,11 @@
 #### 2.3.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     | moyens     |         |      |             |        |
+| 2     | demande     |         |      |             |        |
+| 3     | prevu     |         |      |             |        |
+| 3     | prevu     |         |      |             |        |
+| 3     | prevu     |         |      |             |        |
 #### 2.3.3. Fonctionnalités
 | id   | champ actionable  | type action | description | 
 | ---- | ----------------- | ----------- | ----------- |
