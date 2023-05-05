@@ -66,17 +66,22 @@
 #### 2.3.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | moyens     |         |      |             |        |
-| 2     | demande     |         |      |             |        |
-| 3     | prevu     |         |      |             |        |
-| 3     | prevu     |         |      |             |        |
-| 3     | prevu     |         |      |             |        |
+| 1     | moyens   | moyens           | texte | Affiche les moyens lié à l'intervention            | N/A       |
+| 2     | demande  | demandé à        | texte | Affiche l'heure de demande du moyen lié à l'intervention            | N/A       |
+| 3     | prevu      | prévu à        | texte | Affiche l'heure d'arrivée prévu du moyen lié à l'intervention            | N/A       |
+| 4     | crm      | au CRM à         | texte | Affiche l'heure d'arrivée au CRM du moyen lié à l'intervention            | N/A       |
+| 5     | secteur  | sur le secteur à | texte | Affiche l'heure d'arrivée au secteur du moyen lié à l'intervention             | N/A       |
+| 6     | dispo    | retour disponible à | texte  | Affiche l'heure de disponibilité du moyen lié à l'intervention            | N/A       |
+| 7     | statut   | statut           | liste(texte) | Affiche le stattut de la demande lié à l'intervention (en attente, refusé, accepté)           | N/A       |
+| 8     | action   | N/A              | bouton | Bouton permettant de faire des actions en fonction du statut du moyen            | cliquable       |
+| 9     | demande_moyen  | demande de moyens | bouton     | bouton affichant un popup permettant de faire une demande de moyens supplémentaires            | cliquable       |
 #### 2.3.3. Fonctionnalités
 | id   | champ actionable  | type action | description | 
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+| direct_demande | demande_moyen | clic  | redirection vers la modal "demande de moyens" |
+| suppr_demande  | action        | clic  | Si le statut de la demande est "en attente" affiche une croix permettant d'annuler une demande en cours |
+| edit_demande   | action        | clic  | Si le statut de la demande est "accepté" affiche un crayon permettant de modifier les dates (crm, secteur et dispo)|
+| edit_demande   | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action)        | passif | Si le statut de la demande est "refusé" grise toute la ligne de la demande |
 
 ### 2.4. Page demandes de moyens
 #### 2.4.1. Maquette
