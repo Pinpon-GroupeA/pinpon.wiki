@@ -1,8 +1,56 @@
 # Documentation fonctionnelle
 
+# Maquette
+https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&node-id=0-1&t=XlteAiVPyVssebuV-0
+
+# Sommaire
+- 1. Générale
+  - 1.1. Page de connexion
+    - 1.1.1. Maquette
+    - 1.1.2. Champs
+    - 1.1.3. Fonctionnalités
+  - 1.2.  Page liste interventions
+    - 1.2.1. Maquette
+    - 1.2.2. Champs
+    - 1.2.3. Fonctionnalités
+- 2. Côté COS
+  - 2.1. Page carte
+    - 2.1.1. Maquette
+    - 2.1.2. Champs
+    - 2.1.3. Fonctionnalités
+  - 2.2. Page tableau des moyens
+    - 2.2.1. Maquette
+    - 2.2.2. Champs
+    - 2.2.3. Fonctionnalités
+  - 2.3. Page demandes de moyens
+    - 2.3.1. Maquette
+    - 2.3.2. Champs
+    - 2.3.3. Fonctionnalités
+  - 2.4. Page drone
+    - 2.4.1. Maquette
+    - 2.4.2. Champs
+    - 2.4.3. Fonctionnalités
+  - 2.5. Page galerie photo
+    - 2.5.1. Maquette
+    - 2.5.2. Champs
+    - 2.5.3. Fonctionnalités
+  - 2.6. Page vidéo
+    - 2.6.1. Maquette
+    - 2.6.2. Champs
+    - 2.6.3. Fonctionnalités
+- 3. Côté CODIS
+  - 3.1. Page création d'intervention
+    - 3.1.1. Maquette
+    - 3.1.2. Champs
+    - 3.1.3. Fonctionnalités
+  - 3.2. Page moyens demandés
+    - 3.2.1. Maquette
+    - 3.2.2. Champs
+    - 3.2.3. Fonctionnalités
+
 ## 1. Générale
   
-  ### 1.1. Page de connexion
+### 1.1. Page de connexion
 #### 1.1.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234800100-1abe4177-23bd-427f-8b61-5a87c05f4975.png)
 #### 1.1.2. Champs
@@ -57,35 +105,48 @@
 |   5   |  carte         |    passive       |   Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. (A VOIR, pour l'instant rafraîchissement pas prévu)   |
 |   6  |  carte         |    passive       |   Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
 
-
-### 2.2. Page informations (A compléter)
-
-### 2.3. Page tableau des moyens
-#### 2.3.1. Maquette
+### 2.2. Page tableau des moyens
+#### 2.2.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804247-4fb5fbb9-0e0d-4bd7-9775-13f8cc56ae7c.png)
-#### 2.3.2. Champs
+#### 2.2.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
 | 1     | moyens   | moyens           | texte | Affiche les moyens lié à l'intervention            | N/A       |
 | 2     | demande  | demandé à        | texte | Affiche l'heure de demande du moyen lié à l'intervention            | N/A       |
-| 3     | prevu      | prévu à        | texte | Affiche l'heure d'arrivée prévu du moyen lié à l'intervention            | N/A       |
+| 3     | prevu    | prévu à        | texte | Affiche l'heure d'arrivée prévu du moyen lié à l'intervention            | N/A       |
 | 4     | crm      | au CRM à         | texte | Affiche l'heure d'arrivée au CRM du moyen lié à l'intervention            | N/A       |
 | 5     | secteur  | sur le secteur à | texte | Affiche l'heure d'arrivée au secteur du moyen lié à l'intervention             | N/A       |
 | 6     | dispo    | retour disponible à | texte  | Affiche l'heure de disponibilité du moyen lié à l'intervention            | N/A       |
-| 7     | statut   | statut           | liste(texte) | Affiche le stattut de la demande lié à l'intervention (en attente, refusé, accepté)           | N/A       |
-| 8     | action   | N/A              | bouton | Bouton permettant de faire des actions en fonction du statut du moyen            | cliquable       |
-| 9     | demande_moyen  | demande de moyens | bouton     | bouton affichant un popup permettant de faire une demande de moyens supplémentaires            | cliquable       |
-#### 2.3.3. Fonctionnalités
+| 7     | action   | N/A              | bouton | Bouton permettant de faire des actions en fonction du statut du moyen | cliquable       |
+| 8     | demande_moyen | demande de moyens | bouton | bouton affichant un popup permettant de faire une demande de moyens supplémentaires| cliquable |
+#### 2.2.3. Fonctionnalités
 | id   | champ actionable  | type action | description | 
 | ---- | ----------------- | ----------- | ----------- |
 | direct_demande | demande_moyen | clic  | redirection vers la modal "demande de moyens" |
 | suppr_demande  | action        | clic  | Si le statut de la demande est "en attente" affiche une croix permettant d'annuler une demande en cours |
 | edit_demande   | action        | clic  | Si le statut de la demande est "accepté" affiche un crayon permettant de modifier les dates (crm, secteur et dispo)|
-| edit_demande   | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action)        | passif | Si le statut de la demande est "refusé" grise toute la ligne de la demande |
+| affich_table | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | affiche d'abord les moyens déployés sur un interventions puis les demandes supplémentaires |
+| affich_demande | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | ligne légèrement grisé pour faire la différenciation entre les moyens et les demandes supplémentaires |
 
-### 2.4. Page demandes de moyens
-#### 2.4.1. Maquette
+### 2.3. Page demandes de moyens
+#### 2.3.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804370-310a6f2d-0430-4baf-a7f2-83e87cbc35e2.png)
+#### 2.3.2. Champs
+| index | id   | libellé | type | description | action |
+| ----- | ---- | ------- | ---- | ----------- | ------ |
+| 1     |      |         |      |             |        |
+| 2     |      |         |      |             |        |
+| 3     |      |         |      |             |        |
+#### 2.3.3. Fonctionnalités
+| id   | champ actionable  | type action | description |
+| ---- | ----------------- | ----------- | ----------- |
+|      |                   |             |             |
+|      |                   |             |             |
+|      |                   |             |             |
+
+### 2.4. Page drone
+#### 2.4.1. Maquette
+![image](https://user-images.githubusercontent.com/47176899/234804618-53e98f8d-c4c6-483c-8c10-0f72294e3ce2.png)
 #### 2.4.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
@@ -99,9 +160,9 @@
 |      |                   |             |             |
 |      |                   |             |             |
 
-### 2.5. Page drone
+### 2.5. Page galerie photo
 #### 2.5.1. Maquette
-![image](https://user-images.githubusercontent.com/47176899/234804618-53e98f8d-c4c6-483c-8c10-0f72294e3ce2.png)
+![image](https://user-images.githubusercontent.com/47176899/234804723-bb0def17-cd2a-46eb-b7bf-323beea9a96d.png)
 #### 2.5.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
@@ -115,36 +176,16 @@
 |      |                   |             |             |
 |      |                   |             |             |
 
-### 2.6. Page galerie photo
+### 2.6. Page vidéo
 #### 2.6.1. Maquette
-![image](https://user-images.githubusercontent.com/47176899/234804723-bb0def17-cd2a-46eb-b7bf-323beea9a96d.png)
+![image](https://user-images.githubusercontent.com/47176899/234804856-5a2e586d-518f-4eea-b215-54850fd3ec32.png)
 #### 2.6.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     | vidéo | N/A    | vidéo| Affichage vidéo de la caméra du drone en direct |        |
 #### 2.6.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
-
-### 2.7. Page vidéo
-#### 2.7.1. Maquette
-![image](https://user-images.githubusercontent.com/47176899/234804856-5a2e586d-518f-4eea-b215-54850fd3ec32.png)
-#### 2.7.2. Champs
-| index | id   | libellé | type | description | action |
-| ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
-#### 2.7.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
-| ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
 |      |                   |             |             |
 
 ## 3. Côté CODIS
