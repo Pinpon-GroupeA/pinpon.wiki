@@ -70,6 +70,7 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 1.2.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
+| 1     | voir_demandes | voir toutes les demandes | bouton | (Pour CODIS) Bouton permettant de voir toutes les demandes en cours | cliquable |
 | 1     | lieu       | N/A | texte        | adresse ou coordonnée de l'intervention | N/A       |
 | 2     | type_inter | N/A | liste(texte) | type de l'intervention (INC=incendit (texte en rouge) ou SAP=secours à personne (texte en vert)) | N/A       |
 | 3     | date       | N/A | date         | date de la création de l'intervention            | N/A       |
@@ -77,6 +78,7 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 1.2.3. Fonctionnalités
 | id   | champ actionnable | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
+| direct_demandes | voir_demandes | clic | En tant que CODIS, rediction vers "Page demandes page" |
 | direct_inter  | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
 | crea_inter   | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
 | mise_evid_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes en cours sont affiché en noir et celle sans demande en gris  |
@@ -134,15 +136,18 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.3.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     | VSAP | Véhicule de secours aux publics (VSAP) | Texte     | Affiche le nombre de VSAP supplémentaires demandés | N/A |
+| 2     | FTP  | Fourgon pompe-tonne (FTP)       | Texte     | Affiche le nombre de FTP supplémentaires demandés         | N/A |
+| 3     | VLCP | VL Chef de projet (VLCP)        | Texte     | Affiche le nombre de VLCP supplémentaires demandés        | N/A |
+| 4     | btn_plus  | +        | Bouton    | Bouton permettant d'ajouter une demande supplémentaire pour le véhicule souhaité        | cliquable |
+| 5     | btn_moins | -        | Bouton    | Bouton permettant d'enlever une demande supplémentaire pour le véhicule souhaité        | cliquable |
+| 6     | btn_envoi | Envoyer  | Bouton    | Bouton permettant de confirmer toutes les demandes supplémentaires pour tous les véhicules        | cliquable |
 #### 2.3.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+| ajout_demande | btn_plus  | clic       | Ajoute une demande supplémentaires pour le véhicule souhaité            |
+| suppr_demande | btn_moins | clic       | Enlève une demande supplémentaires pour le véhicule souhaité            |
+| envoi_demande | btn_envoi | clic       | Confirme toutes les demandes supplémentaires pour tous les véhicules            |
 
 ### 2.4. Page drone
 #### 2.4.1. Maquette
@@ -195,15 +200,20 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 3.1.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     | dangers | type de danger | Dropdown | champ texte permettant sélectionner le type de danger de l'intervention | selectionnable |
+| 2     | rue     | rue            | Texte    | champ texte permettant d'inscrire la rue de l'intervention            | editable       |
+| 3     | cp      | code postal    | Texte    | champ texte permettant d'inscrire le code postal de l'intervention    | editable       |
+| 4     | ville   | ville          | Texte    | champ texte permettant d'inscrire la ville de l'intervention          | editable       |
+| 5     | lat     | latitude       | Texte    | champ texte permettant d'inscrire la latitude de l'intervention       | editable       |
+| 6     | long    | longitude      | Texte    | champ texte permettant d'inscrire la longitude de l'intervention      | editable       |
+| 7     | btn_suiv| suivant        | Bouton   | bouton permettant créer une nouvelle intervention | cliquable |
+| 8     | btn_reinit| réinitialiser| Bouton   | bouton permettant réinitaliser tous les champs | cliquable |
+
 #### 3.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+| suivant | btn_suiv       | clic        | bouton permettant de valider la création d'une nouvelle intervention si le formulaire est complet            |
+| reinit  | btn_reinit     | clic        | bouton permettant de réinitialiser le formulaire en vidant tous les champs texte            |
 
 ### 3.2. Page moyens demandés
 #### 3.2.1. Maquette
