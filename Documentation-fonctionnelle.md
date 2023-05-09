@@ -56,13 +56,13 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 1.1.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | id          | identifiant | texte  | champ texte permettant d'inscrire son identifiant afin de se connecter | editable  |
-| 2     | pwd         | mot de passe| texte  | champ texte permettant d'inscrire son mot de passe afin de se connecter| editable  |
+| 1     | id          | identifiant | texte  | (obligatoire) champ texte permettant d'inscrire son identifiant afin de se connecter | editable  |
+| 2     | pwd         | mot de passe| texte  | (obligatoire) champ texte permettant d'inscrire son mot de passe afin de se connecter| editable  |
 | 3     | btn_connect | connexion   | bouton | bouton permettant de se connecter à l'application            | cliquable |
 #### 1.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| connect     | bloc(id, pwd) | clic     | Si identifiant et mot de passe correct, redirection sur "Page liste interventions"|
+| connect | btn_connect    | clic        | Si identifiant et mot de passe correct, redirection sur "Page liste interventions"|
 
   ### 1.2.  Page liste interventions
 #### 1.2.1. Maquette
@@ -187,7 +187,7 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.6.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | vidéo | N/A    | vidéo| Affichage vidéo de la caméra du drone en direct |        |
+| 1     | video | N/A    | video| Affichage vidéo de la caméra du drone en direct | N/A       |
 #### 2.6.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
@@ -212,8 +212,8 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 3.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| suivant | btn_suiv       | clic        | bouton permettant de valider la création d'une nouvelle intervention si le formulaire est complet            |
-| reinit  | btn_reinit     | clic        | bouton permettant de réinitialiser le formulaire en vidant tous les champs texte            |
+| suivant | btn_suiv       | clic        | (obligatoire) bouton permettant de valider la création d'une nouvelle intervention si le formulaire est complet            |
+| reinit  | btn_reinit     | clic        | (obligatoire) bouton permettant de réinitialiser le formulaire en vidant tous les champs texte            |
 
 ### 3.2. Page moyens demandés
 #### 3.2.1. Maquette
