@@ -1,88 +1,44 @@
 # Documentation fonctionnelle
 
-# Maquette
+## Maquette
 https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&node-id=0-1&t=XlteAiVPyVssebuV-0
 
-# Sommaire
-- 1. Générale
-  - 1.1. Page de connexion
-    - 1.1.1. Maquette
-    - 1.1.2. Champs
-    - 1.1.3. Fonctionnalités
-  - 1.2.  Page liste interventions
-    - 1.2.1. Maquette
-    - 1.2.2. Champs
-    - 1.2.3. Fonctionnalités
-- 2. Côté COS
-  - 2.1. Page carte
-    - 2.1.1. Maquette
-    - 2.1.2. Champs
-    - 2.1.3. Fonctionnalités
-  - 2.2. Page tableau des moyens
-    - 2.2.1. Maquette
-    - 2.2.2. Champs
-    - 2.2.3. Fonctionnalités
-  - 2.3. Page demandes de moyens
-    - 2.3.1. Maquette
-    - 2.3.2. Champs
-    - 2.3.3. Fonctionnalités
-  - 2.4. Page drone
-    - 2.4.1. Maquette
-    - 2.4.2. Champs
-    - 2.4.3. Fonctionnalités
-  - 2.5. Page galerie photo
-    - 2.5.1. Maquette
-    - 2.5.2. Champs
-    - 2.5.3. Fonctionnalités
-  - 2.6. Page vidéo
-    - 2.6.1. Maquette
-    - 2.6.2. Champs
-    - 2.6.3. Fonctionnalités
-- 3. Côté CODIS
-  - 3.1. Page création d'intervention
-    - 3.1.1. Maquette
-    - 3.1.2. Champs
-    - 3.1.3. Fonctionnalités
-  - 3.2. Page moyens demandés
-    - 3.2.1. Maquette
-    - 3.2.2. Champs
-    - 3.2.3. Fonctionnalités
 
 ## 1. Générale
-  
+  
 ### 1.1. Page de connexion
 #### 1.1.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234800100-1abe4177-23bd-427f-8b61-5a87c05f4975.png)
 #### 1.1.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | id          | identifiant | texte  | (obligatoire) champ texte permettant d'inscrire son identifiant afin de se connecter | editable  |
-| 2     | pwd         | mot de passe| texte  | (obligatoire) champ texte permettant d'inscrire son mot de passe afin de se connecter| editable  |
-| 3     | btn_connect | connexion   | bouton | bouton permettant de se connecter à l'application            | cliquable |
+| 1     | id          | identifiant | texte  | (obligatoire) champ texte permettant d'inscrire son identifiant afin de se connecter | editable  |
+| 2     | pwd         | mot de passe| texte  | (obligatoire) champ texte permettant d'inscrire son mot de passe afin de se connecter| editable  |
+| 3     | btn_connect | connexion   | bouton | bouton permettant de se connecter à l'application            | cliquable |
 #### 1.1.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| connect | btn_connect    | clic        | Si identifiant et mot de passe correct, redirection sur "Page liste interventions"|
+| connect | btn_connect    | clic        | Si identifiant et mot de passe correct, redirection sur "Page liste interventions"|
 
-  ### 1.2.  Page liste interventions
+  ### 1.2.  Page liste interventions
 #### 1.2.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/235610608-fe7f0d54-9218-4079-9fda-58518d8f850b.png)
 #### 1.2.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | voir_demandes | voir toutes les demandes | bouton | (Pour CODIS) Bouton permettant de voir toutes les demandes en cours | cliquable |
-| 1     | lieu       | N/A | texte        | adresse ou coordonnée de l'intervention | N/A       |
-| 2     | type_inter | N/A | liste(texte) | type de l'intervention (INC=incendit (texte en rouge) ou SAP=secours à personne (texte en vert)) | N/A       |
-| 3     | date       | N/A | date         | date de la création de l'intervention            | N/A       |
-| 4     | btn_crea_inter | (+) | bouton   | (Pour CODIS) bouton permettant de créer de nouvelles interventions | cliquable |
+| 1     | voir_demandes | voir toutes les demandes | bouton | (Pour CODIS) Bouton permettant de voir toutes les demandes en cours | cliquable |
+| 1     | lieu       | N/A | texte        | adresse ou coordonnée de l'intervention | N/A       |
+| 2     | type_inter | N/A | liste(texte) | type de l'intervention (INC=incendit (texte en rouge) ou SAP=secours à personne (texte en vert)) | N/A       |
+| 3     | date       | N/A | date         | date de la création de l'intervention            | N/A       |
+| 4     | btn_crea_inter | (+) | bouton   | (Pour CODIS) bouton permettant de créer de nouvelles interventions | cliquable |
 #### 1.2.3. Fonctionnalités
-| id   | champ actionnable | type action | description |
+| id   | champ actionnable | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
 | direct_demandes | voir_demandes | clic | En tant que CODIS, rediction vers "Page demandes page" |
-| direct_inter  | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
-| crea_inter   | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
-| mise_evid_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes en cours sont affiché en noir et celle sans demande en gris  |
-| prio_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes sont affichées en priorité   |
+| direct_inter  | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
+| crea_inter   | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
+| mise_evid_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes en cours sont affiché en noir et celle sans demande en gris  |
+| prio_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes sont affichées en priorité   |
 
 ## 2. Côté COS
 
@@ -90,43 +46,43 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.1.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234803132-e326665d-9e0b-4758-80b1-9307a46f99c9.png)
 #### 2.1.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | couleurs | type : |   liste (icon/png)   |      affiche la liste des couleurs     | cliquable     |
-| 2     | crm |     N/A    |  liste (icon/png)    |   affiche la liste des symboles lié au CRM     | cliquable      |
-| 2     | sources |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les sources    | cliquable      |
-| 2     | moyens |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les moyens     | cliquable      |
-| 3     | carte    |   N/A    |  map  |      affiche la carte des opérations       |    N/A    |
+| 1     | couleurs | type : |   liste (icon/png)   |      affiche la liste des couleurs     | cliquable     |
+| 2     | crm |     N/A    |  liste (icon/png)    |   affiche la liste des symboles lié au CRM     | cliquable      |
+| 2     | sources |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les sources    | cliquable      |
+| 2     | moyens |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les moyens     | cliquable      |
+| 3     | carte    |   N/A    |  map  |      affiche la carte des opérations       |    N/A    |
 
 #### 2.1.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|   2   |   couleurs            |   clic         |      Permet de sélectionner une couleur afin de désigner un type de problème |
-|   3   |  bloc(crm,sources,moyens)         |    drag and drop        |      permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
-|  4  |  carte         |    passive       | La carte affiche sous forme de point bleu les accès d'eau |
-|   5   |  carte         |    passive       |   Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. (A VOIR, pour l'instant rafraîchissement pas prévu)   |
-|   6  |  carte         |    passive       |   Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
+|   2   |   couleurs            |   clic         |      Permet de sélectionner une couleur afin de désigner un type de problème |
+|   3   |  bloc(crm,sources,moyens)         |    drag and drop        |      permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
+|  4  |  carte         |    passive       | La carte affiche sous forme de point bleu les accès d'eau |
+|   5   |  carte         |    passive       |   Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. (A VOIR, pour l'instant rafraîchissement pas prévu)   |
+|   6  |  carte         |    passive       |   Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
 
 ### 2.2. Page tableau des moyens
 #### 2.2.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804247-4fb5fbb9-0e0d-4bd7-9775-13f8cc56ae7c.png)
 #### 2.2.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | moyens   | moyens           | texte | Affiche les moyens lié à l'intervention            | N/A       |
-| 2     | demande  | demandé à        | texte | Affiche l'heure de demande du moyen lié à l'intervention            | N/A       |
-| 3     | prevu    | prévu à        | texte | Affiche l'heure d'arrivée prévu du moyen lié à l'intervention            | N/A       |
-| 4     | crm      | au CRM à         | texte | Affiche l'heure d'arrivée au CRM du moyen lié à l'intervention            | N/A       |
-| 5     | secteur  | sur le secteur à | texte | Affiche l'heure d'arrivée au secteur du moyen lié à l'intervention             | N/A       |
-| 6     | dispo    | retour disponible à | texte  | Affiche l'heure de disponibilité du moyen lié à l'intervention            | N/A       |
-| 7     | action   | N/A              | bouton | Bouton permettant de faire des actions en fonction du statut du moyen | cliquable       |
-| 8     | demande_moyen | demande de moyens | bouton | bouton affichant un popup permettant de faire une demande de moyens supplémentaires| cliquable |
+| 1     | moyens   | moyens           | texte | Affiche les moyens lié à l'intervention            | N/A       |
+| 2     | demande  | demandé à        | texte | Affiche l'heure de demande du moyen lié à l'intervention            | N/A       |
+| 3     | prevu    | prévu à        | texte | Affiche l'heure d'arrivée prévu du moyen lié à l'intervention            | N/A       |
+| 4     | crm      | au CRM à         | texte | Affiche l'heure d'arrivée au CRM du moyen lié à l'intervention            | N/A       |
+| 5     | secteur  | sur le secteur à | texte | Affiche l'heure d'arrivée au secteur du moyen lié à l'intervention             | N/A       |
+| 6     | dispo    | retour disponible à | texte  | Affiche l'heure de disponibilité du moyen lié à l'intervention            | N/A       |
+| 7     | action   | N/A              | bouton | Bouton permettant de faire des actions en fonction du statut du moyen | cliquable       |
+| 8     | demande_moyen | demande de moyens | bouton | bouton affichant un popup permettant de faire une demande de moyens supplémentaires| cliquable |
 #### 2.2.3. Fonctionnalités
-| id   | champ actionable  | type action | description | 
+| id   | champ actionable  | type action | description | 
 | ---- | ----------------- | ----------- | ----------- |
-| direct_demande | demande_moyen | clic  | redirection vers la modal "demande de moyens" |
-| suppr_demande  | action        | clic  | Si le statut de la demande est "en attente" affiche une croix permettant d'annuler une demande en cours |
-| edit_demande   | action        | clic  | Si le statut de la demande est "accepté" affiche un crayon permettant de modifier les dates (crm, secteur et dispo)|
+| direct_demande | demande_moyen | clic  | redirection vers la modal "demande de moyens" |
+| suppr_demande  | action        | clic  | Si le statut de la demande est "en attente" affiche une croix permettant d'annuler une demande en cours |
+| edit_demande   | action        | clic  | Si le statut de la demande est "accepté" affiche un crayon permettant de modifier les dates (crm, secteur et dispo)|
 | affich_table | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | affiche d'abord les moyens déployés sur un interventions puis les demandes supplémentaires |
 | affich_demande | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | ligne légèrement grisé pour faire la différenciation entre les moyens et les demandes supplémentaires |
 
@@ -134,100 +90,103 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.3.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804370-310a6f2d-0430-4baf-a7f2-83e87cbc35e2.png)
 #### 2.3.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | VSAP | Véhicule de secours aux publics (VSAP) | Texte     | Affiche le nombre de VSAP supplémentaires demandés | N/A |
-| 2     | FTP  | Fourgon pompe-tonne (FTP)       | Texte     | Affiche le nombre de FTP supplémentaires demandés         | N/A |
-| 3     | VLCP | VL Chef de projet (VLCP)        | Texte     | Affiche le nombre de VLCP supplémentaires demandés        | N/A |
-| 4     | btn_plus  | +        | Bouton    | Bouton permettant d'ajouter une demande supplémentaire pour le véhicule souhaité        | cliquable |
-| 5     | btn_moins | -        | Bouton    | Bouton permettant d'enlever une demande supplémentaire pour le véhicule souhaité        | cliquable |
-| 6     | btn_envoi | Envoyer  | Bouton    | Bouton permettant de confirmer toutes les demandes supplémentaires pour tous les véhicules        | cliquable |
+| 1     | VSAP | Véhicule de secours aux publics (VSAP) | Texte     | Affiche le nombre de VSAP supplémentaires demandés | N/A |
+| 2     | FTP  | Fourgon pompe-tonne (FTP)       | Texte     | Affiche le nombre de FTP supplémentaires demandés         | N/A |
+| 3     | VLCP | VL Chef de projet (VLCP)        | Texte     | Affiche le nombre de VLCP supplémentaires demandés        | N/A |
+| 4     | btn_plus  | +        | Bouton    | Bouton permettant d'ajouter une demande supplémentaire pour le véhicule souhaité        | cliquable |
+| 5     | btn_moins | -        | Bouton    | Bouton permettant d'enlever une demande supplémentaire pour le véhicule souhaité        | cliquable |
+| 6     | btn_envoi | Envoyer  | Bouton    | Bouton permettant de confirmer toutes les demandes supplémentaires pour tous les véhicules        | cliquable |
 #### 2.3.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| ajout_demande | btn_plus  | clic       | Ajoute une demande supplémentaires pour le véhicule souhaité            |
-| suppr_demande | btn_moins | clic       | Enlève une demande supplémentaires pour le véhicule souhaité            |
-| envoi_demande | btn_envoi | clic       | Confirme toutes les demandes supplémentaires pour tous les véhicules            |
+| ajout_demande | btn_plus  | clic       | Ajoute une demande supplémentaires pour le véhicule souhaité            |
+| suppr_demande | btn_moins | clic       | Enlève une demande supplémentaires pour le véhicule souhaité            |
+| envoi_demande | btn_envoi | clic       | Confirme toutes les demandes supplémentaires pour tous les véhicules            |
 
 ### 2.4. Page drone
 #### 2.4.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804618-53e98f8d-c4c6-483c-8c10-0f72294e3ce2.png)
 #### 2.4.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     |      |         |      |             |        |
+| 2     |      |         |      |             |        |
+| 3     |      |         |      |             |        |
 #### 2.4.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+|      |                   |             |             |
+|      |                   |             |             |
+|      |                   |             |             |
 
 ### 2.5. Page galerie photo
 #### 2.5.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804723-bb0def17-cd2a-46eb-b7bf-323beea9a96d.png)
 #### 2.5.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     |      |         |      |             |        |
+| 2     |      |         |      |             |        |
+| 3     |      |         |      |             |        |
 #### 2.5.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+|      |                   |             |             |
+|      |                   |             |             |
+|      |                   |             |             |
 
 ### 2.6. Page vidéo
 #### 2.6.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804856-5a2e586d-518f-4eea-b215-54850fd3ec32.png)
 #### 2.6.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | video | N/A    | video| Affichage vidéo de la caméra du drone en direct | N/A       |
+| 1     | video | N/A    | video| Affichage vidéo de la caméra du drone en direct | N/A       |
 #### 2.6.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
+|      |                   |             |             |
 
 ## 3. Côté CODIS
 ### 3.1. Page création d'intervention
 #### 3.1.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234805333-6b8b91af-cbdd-4827-a3b3-b03bcc89f7e9.png)
 #### 3.1.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | dangers | type de danger | Dropdown | champ texte permettant sélectionner le type de danger de l'intervention | selectionnable |
-| 2     | rue     | rue            | Texte    | champ texte permettant d'inscrire la rue de l'intervention            | editable       |
-| 3     | cp      | code postal    | Texte    | champ texte permettant d'inscrire le code postal de l'intervention    | editable       |
-| 4     | ville   | ville          | Texte    | champ texte permettant d'inscrire la ville de l'intervention          | editable       |
-| 5     | lat     | latitude       | Texte    | champ texte permettant d'inscrire la latitude de l'intervention       | editable       |
-| 6     | long    | longitude      | Texte    | champ texte permettant d'inscrire la longitude de l'intervention      | editable       |
-| 7     | btn_suiv| suivant        | Bouton   | bouton permettant créer une nouvelle intervention | cliquable |
-| 8     | btn_reinit| réinitialiser| Bouton   | bouton permettant réinitaliser tous les champs | cliquable |
+| 1     | dangers | type de danger | Dropdown | champ texte permettant sélectionner le type de danger de l'intervention | selectionnable |
+| 2     | rue     | rue            | Texte    | champ texte permettant d'inscrire la rue de l'intervention            | editable       |
+| 3     | cp      | code postal    | Texte    | champ texte permettant d'inscrire le code postal de l'intervention    | editable       |
+| 4     | ville   | ville          | Texte    | champ texte permettant d'inscrire la ville de l'intervention          | editable       |
+| 5     | lat     | latitude       | Texte    | champ texte permettant d'inscrire la latitude de l'intervention       | editable       |
+| 6     | long    | longitude      | Texte    | champ texte permettant d'inscrire la longitude de l'intervention      | editable       |
+| 7     | btn_suiv| suivant        | Bouton   | bouton permettant créer une nouvelle intervention | cliquable |
+| 8     | btn_reinit| réinitialiser| Bouton   | bouton permettant réinitaliser tous les champs | cliquable |
 
 #### 3.1.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| suivant | btn_suiv       | clic        | (obligatoire) bouton permettant de valider la création d'une nouvelle intervention si le formulaire est complet            |
-| reinit  | btn_reinit     | clic        | (obligatoire) bouton permettant de réinitialiser le formulaire en vidant tous les champs texte            |
+| suivant | btn_suiv       | clic        | (obligatoire) bouton permettant de valider la création d'une nouvelle intervention si le formulaire est complet            |
+| reinit  | btn_reinit     | clic        | (obligatoire) bouton permettant de réinitialiser le formulaire en vidant tous les champs texte            |
 
 ### 3.2. Page moyens demandés
 #### 3.2.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234805464-b3521d9b-d34b-40e9-883d-898969d74343.png)
 #### 3.2.2. Champs
-| index | id   | libellé | type | description | action |
+| index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     |   address   |    N/A     |   Texte   |     Affiche l'adresse de l'intervention        |    N/A    |
+| 2     |   date   |    N/A     |   Texte   |      Affiche la date de création de l'intervention       |    N/A    |
+| 3     |   mean_type   |    N/A     |   Texte   |      Affiche le moyen demandé       |    N/A    |
+| 4     |   request_time   |    N/A     |   Texte   |      Affiche l'heure de la demande       |    N/A    |
+| 5     |   CheckIcon_Button   |    N/A     |   Bouton   |      Permet de valider la demande       |    Cliquable   |
+| 6     |   CloseIcon_Button   |    N/A     |   Bouton   |      Permet de refuser la demande       |    Cliquable    |
 #### 3.2.3. Fonctionnalités
-| id   | champ actionable  | type action | description |
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+|  Accepter    |         CheckIcon_Button          |      Clic       |       Permet de valider la demande      |
+|   Refuser   |         CloseIcon_Button          |      Clic       |        Permet de refuser la demande     |
+
 
