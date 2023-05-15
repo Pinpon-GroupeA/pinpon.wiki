@@ -52,21 +52,30 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.1.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | couleurs | type : |   liste (icon/png)   |      affiche la liste des couleurs     | cliquable     |
-| 2     | crm |     N/A    |  liste (icon/png)    |   affiche la liste des symboles lié au CRM     | cliquable      |
-| 2     | sources |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les sources    | cliquable      |
-| 2     | moyens |     N/A    |  liste (icon/png)    |   affiche la liste des symboles pour les moyens     | cliquable      |
-| 3     | carte    |   N/A    |  map  |      affiche la carte des opérations       |    N/A    |
-
+| 1     | couleurs | type : |   liste (image)   | Affiche la liste des couleurs     | cliquable     |
+| 2     | moyens |     Moyens :    |  liste (image)    | Affiche la liste des symboles pour les moyens     | cliquable      |
+| 3     | actions  |     Zones d'actions :    |  liste (image)    | Affiche la liste des symboles lié au CRM     | cliquable      |
+| 4     | sources |    Cible/Source :    |  liste (image)    | Affiche la liste des symboles pour les sources    | cliquable      |
+| 5     | carte    |   N/A    |  Map  | Affiche la carte des opérations       |    N/A    |
+| 6     | btn_lines | N/A     | Bouton | Bouton permettant de tracer des lignes | cliquable |
 #### 2.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|   2   |   couleurs            |   clic         |      Permet de sélectionner une couleur afin de désigner un type de problème |
-|   3   |  bloc(crm,sources,moyens)         |    drag and drop        |      permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
-|  4  |  carte         |    passive       | La carte affiche sous forme de point bleu les accès d'eau |
-|   5   |  carte         |    passive       |   Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. (A VOIR, pour l'instant rafraîchissement pas prévu)   |
-|   6  |  carte         |    passive       |   Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
-
+|   1  |  couleurs        |   Clic        | Permet de sélectionner une couleur afin de désigner un type de problème |
+|   2  |  bloc(actions,sources,moyens), carte | Clic and clic | Permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
+|  3   |  carte         |    Passif       | La carte affiche sous forme de point bleu les accès d'eau |
+|  4   |  carte         |    Clic         | Si clique sur un point bleu (accès d'eau) affiche les détails du point d'eau |
+|  5   |  carte         |    Passif       | Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. (A VOIR, pour l'instant rafraîchissement pas prévu)   |
+|  6   |  carte         |    Passif       | Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
+| 7    | (actions ou sources ou moyens) sur carte | Clic | Affiche une croix afin de supprimer un symbole sur la carte |
+| 8    | btn_lines      | Clic            | Change le mode, afin de dessiner des lignes sur la carte ou non |
+| 9    | moyens         | Passif          | Affiche les moyens accepté et non placé sur la carte            |
+| 10   | moyens         | Clic            | affiche une modal permettant de modifier les heures du moyen    |
+| 11   | moyens         | Passif          | Si modification des heures d'arrivée du moyen sur la map, se mets à jour automatique sur le tableau des moyens |
+| 12   | moyens         | Passif          | Passe l'affichage du moyen de tierté en plein sur le moyen est arrivé sur site |
+| 13   | lines          | Clic            | Si clique sur les lignes dans la map (grâce à btn_lines) permet de supprimer les lignes |
+| 14   | couleurs       | Clic            | Mets à jour la couleur de moyens, actions et sources en fonction de la couleur choisi |
+ 
 ### 2.2. Page tableau des moyens
 #### 2.2.1. Maquette
 ![image](https://user-images.githubusercontent.com/47176899/234804247-4fb5fbb9-0e0d-4bd7-9775-13f8cc56ae7c.png)
