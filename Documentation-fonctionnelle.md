@@ -42,7 +42,7 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 | crea_inter   | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
 | mise_evid_inter | nb_demande | passif | En tant que CODIS, pastille de notiication s'affiche si l'intervention à fait au moins une demande  |
 | prio_inter | bloc(lieu, date, nb_demande, statut, type_inter, id) | passif | En tant que CODIS, les interventions avec le plus de demandes de moyens sont affichées en priorité, puis les interventions sont triées par date de création   |
-| direct_tous_demandes | voir_demandes | clic | En tant que CODIS, rediction vers "Page toutes demandes page"
+| direct_tous_demandes | voir_demandes | clic | En tant que CODIS, rediction vers "Page toutes demandes page" |
 
 ## 2. Côté COS
 
@@ -199,15 +199,17 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 3.3.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |   address   |    N/A     |   Texte   |     Affiche l'adresse de l'intervention        |    N/A    |
-| 2     |   date   |    N/A     |   Texte   |      Affiche la date de création de l'intervention       |    N/A    |
-| 3     |   mean_type   |    N/A     |   Texte   |      Affiche le moyen demandé       |    N/A    |
-| 4     |   request_time   |    N/A     |   Texte   |      Affiche l'heure de la demande       |    N/A    |
-| 5     |   CheckIcon_Button   |    N/A     |   Bouton   |      Permet de valider la demande       |    Cliquable   |
-| 6     |   CloseIcon_Button   |    N/A     |   Bouton   |      Permet de refuser la demande       |    Cliquable    |
+| 1     | voir_inter | Interventions | Texte | Bouton permettant de voir toutes les interventions en cours | cliquable |
+| 2     |   address   |    N/A     |   Texte   |     Affiche l'adresse de l'intervention        |    N/A    |
+| 3     |   date   |    N/A     |   Texte   |      Affiche la date de création de l'intervention       |    N/A    |
+| 4     |   mean_type   |    N/A     |   Texte   |      Affiche le moyen demandé       |    N/A    |
+| 5     |   request_time   |    N/A     |   Texte   |      Affiche l'heure de la demande       |    N/A    |
+| 6     |   CheckIcon_Button   |    N/A     |   Bouton   |      Permet de valider la demande       |    Cliquable   |
+| 7     |   CloseIcon_Button   |    N/A     |   Bouton   |      Permet de refuser la demande       |    Cliquable    |
 #### 3.3.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
 | affich_inter | bloc(adress, date)     | Passif     | Affiche en priorité les interventions par la date de création |
 | accepter  | CheckIcon_Button          | Clic       | Permet de valider la demande pour le véhicule en question    |
 | refuser   | CloseIcon_Button          | Clic       | Permet de refuser la demande pour le véhicule en question    |
+| direct_inter | voir_inter | clic | Rediction vers "Page liste interventions" |
