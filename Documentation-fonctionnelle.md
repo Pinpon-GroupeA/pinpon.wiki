@@ -26,19 +26,23 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 1.2.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     | voir_demandes | voir toutes les demandes | bouton | (Pour CODIS) Bouton permettant de voir toutes les demandes en cours | cliquable |
-| 1     | lieu       | N/A | texte        | adresse ou coordonnée de l'intervention | N/A       |
-| 2     | type_inter | N/A | liste(texte) | type de l'intervention (INC=incendit (texte en rouge) ou SAP=secours à personne (texte en vert)) | N/A       |
+| 1     | voir_demandes | Moyens Demandés | texte | (Pour CODIS) Bouton permettant de voir toutes les demandes en cours | cliquable |
+| 2     | lieu       | N/A | texte        | adresse ou coordonnée de l'intervention | N/A       |
 | 3     | date       | N/A | date         | date de la création de l'intervention            | N/A       |
-| 4     | btn_crea_inter | (+) | bouton   | (Pour CODIS) bouton permettant de créer de nouvelles interventions | cliquable |
+| 4     | nb_demande | N/A | Nombre       | (Pour CODIS) Affiche une pastille avec le nombre de moyens demandés pour chaque intervention | N/A |
+| 4     | statut     | N/A | Texte        | Affiche le statut de l'intervention           | N/A       |
+| 5     | type_inter | N/A | liste(texte) | type de l'intervention (INC=incendit (texte en rouge) ou SAP=secours à personne (texte en vert)) | N/A       |
+| 6     | id       | N/A | Texte          | Affiche l'id de l'intervention            | N/A       |
+| 7     | btn_crea_inter | (+) | bouton   | (Pour CODIS) bouton permettant de créer de nouvelles interventions | cliquable |
 #### 1.2.3. Fonctionnalités
 | id   | champ actionnable | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
 | direct_demandes | voir_demandes | clic | En tant que CODIS, rediction vers "Page demandes page" |
-| direct_inter  | bloc(lieu, type_inter, date) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
+| direct_inter  | bloc(lieu, date, nb_demande, statut, type_inter, id) | clic   | rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS |
 | crea_inter   | btn_crea_inter               | clic   | En tant que CODIS, affiche la modal de création d'intervention           |
-| mise_evid_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes en cours sont affiché en noir et celle sans demande en gris  |
-| prio_inter | bloc(lieu, type_inter, date) | passif | En tant que CODIS, les interventions avec des demandes sont affichées en priorité   |
+| mise_evid_inter | nb_demande | passif | En tant que CODIS, pastille de notiication s'affiche si l'intervention à fait au moins une demande  |
+| prio_inter | bloc(lieu, date, nb_demande, statut, type_inter, id) | passif | En tant que CODIS, les interventions avec le plus de demandes de moyens sont affichées en priorité, puis les interventions sont triées par date de création   |
+| direct_tous_demandes | voir_demandes | clic | En tant que CODIS, rediction vers "Page toutes demandes page"
 
 ## 2. Côté COS
 
@@ -186,7 +190,24 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 3.2.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|  Accepter    |         CheckIcon_Button          |      Clic       |       Permet de valider la demande      |
-|   Refuser   |         CloseIcon_Button          |      Clic       |        Permet de refuser la demande     |
+| accepter  | CheckIcon_Button          | Clic       | Permet de valider la demande pour le véhicule en question    |
+| refuser   | CloseIcon_Button          | Clic       | Permet de refuser la demande pour le véhicule en question    |
 
-
+### 3.3. Page tous moyens demandés
+#### 3.3.1. Maquette
+![image](https://user-images.githubusercontent.com/47176899/234805464-b3521d9b-d34b-40e9-883d-898969d74343.png)
+#### 3.3.2. Champs
+| index | id   | libellé | type | description | action |
+| ----- | ---- | ------- | ---- | ----------- | ------ |
+| 1     |   address   |    N/A     |   Texte   |     Affiche l'adresse de l'intervention        |    N/A    |
+| 2     |   date   |    N/A     |   Texte   |      Affiche la date de création de l'intervention       |    N/A    |
+| 3     |   mean_type   |    N/A     |   Texte   |      Affiche le moyen demandé       |    N/A    |
+| 4     |   request_time   |    N/A     |   Texte   |      Affiche l'heure de la demande       |    N/A    |
+| 5     |   CheckIcon_Button   |    N/A     |   Bouton   |      Permet de valider la demande       |    Cliquable   |
+| 6     |   CloseIcon_Button   |    N/A     |   Bouton   |      Permet de refuser la demande       |    Cliquable    |
+#### 3.3.3. Fonctionnalités
+| id   | champ actionable  | type action | description |
+| ---- | ----------------- | ----------- | ----------- |
+| affich_inter | bloc(adress, date)     | Passif     | Affiche en priorité les interventions par la date de création |
+| accepter  | CheckIcon_Button          | Clic       | Permet de valider la demande pour le véhicule en question    |
+| refuser   | CloseIcon_Button          | Clic       | Permet de refuser la demande pour le véhicule en question    |
