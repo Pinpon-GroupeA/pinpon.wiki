@@ -61,20 +61,20 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|   1  |  couleurs        |   Clic        | Permet de sélectionner une couleur afin de désigner un type de problème |
-|   2  |  bloc(actions,sources,moyens), carte | Clic and clic | Permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
-|  3   |  carte         |    Passif       | La carte affiche sous forme de point bleu les accès d'eau |
-|  4   |  carte         |    Clic         | Si clique sur un point bleu (accès d'eau) affiche les détails du point d'eau |
-|  5   |  carte         |    Passif       | Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. (A VOIR, pour l'instant rafraîchissement pas prévu)   |
-|  6   |  carte         |    Passif       | Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
-| 7    | (actions ou sources ou moyens) sur carte | Clic | Affiche une croix afin de supprimer un symbole sur la carte |
-| 8    | btn_lines      | Clic            | Change le mode, afin de dessiner des lignes sur la carte ou non |
-| 9    | moyens         | Passif          | Affiche les moyens accepté et non placé sur la carte            |
-| 10   | moyens         | Clic            | affiche une modal permettant de modifier les heures du moyen    |
-| 11   | moyens         | Passif          | Si modification des heures d'arrivée du moyen sur la map, se mets à jour automatique sur le tableau des moyens |
-| 12   | moyens         | Passif          | Passe l'affichage du moyen de tierté en plein sur le moyen est arrivé sur site |
-| 13   | lines          | Clic            | Si clique sur les lignes dans la map (grâce à btn_lines) permet de supprimer les lignes |
-| 14   | couleurs       | Clic            | Mets à jour la couleur de moyens, actions et sources en fonction de la couleur choisi |
+| affiche_couleurs  |  couleurs        |   Clic        | Permet de sélectionner une couleur afin de désigner un type de problème |
+| place_symboles |  bloc(actions,sources,moyens), carte | Clic and clic | Permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut     |
+|  points_eau   |  carte         |    Passif       | La carte affiche sous forme de point bleu les accès d'eau |
+|  details_eau   |  carte         |    Clic         | Si clique sur un point bleu (accès d'eau) affiche les détails du point d'eau |
+|  synchro  |  carte         |    Passif       | Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones. |
+|  synchro_symbole |  carte         |    Passif       | Lorsqu'un COS accède à la carte, il récupère l'ensemble des symboles déjà placé concernant la situation  |
+| suppr_moyen  | (actions ou sources ou moyens) sur carte | Clic | Affiche une croix afin de supprimer un symbole sur la carte |
+| draw_lines  | btn_lines      | Clic            | Change le mode, afin de dessiner des lignes sur la carte ou non |
+| moyen_dispo | moyens         | Passif          | Affiche les moyens accepté et non placé sur la carte            |
+| moyen_heure  | moyens         | Clic            | affiche une modal permettant de modifier les heures du moyen    |
+| synchro_tableau  | moyens         | Passif          | Si modification des heures d'arrivée du moyen sur la map, se mets à jour automatique sur le tableau des moyens |
+| trait_plein | moyens         | Passif          | Passe l'affichage du moyen de tierté en plein sur le moyen est arrivé sur site |
+| suppr_lines | lines          | Clic            | Si clique sur les lignes dans la map (grâce à btn_lines) permet de supprimer les lignes |
+| maj_couleur | couleurs       | Clic            | Mets à jour la couleur de moyens, actions et sources en fonction de la couleur choisi |
  
 ### 2.2. Page tableau des moyens
 #### 2.2.1. Maquette
@@ -91,13 +91,13 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 | 7     | action   | N/A              | bouton | Bouton permettant de faire des actions en fonction du statut du moyen | cliquable       |
 | 8     | demande_moyen | demande de moyens | bouton | bouton affichant un popup permettant de faire une demande de moyens supplémentaires| cliquable |
 #### 2.2.3. Fonctionnalités
-| id   | champ actionable  | type action | description | 
+| id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
 | direct_demande | demande_moyen | clic  | redirection vers la modal "demande de moyens" |
 | suppr_demande  | action        | clic  | Si le statut de la demande est "en attente" affiche une croix permettant d'annuler une demande en cours |
 | edit_demande   | action        | clic  | Si le statut de la demande est "accepté" affiche un crayon permettant de modifier les dates (crm, secteur et dispo)|
-| affich_table | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | affiche d'abord les moyens déployés sur un interventions puis les demandes supplémentaires |
-| affich_demande | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | ligne légèrement grisé pour faire la différenciation entre les moyens et les demandes supplémentaires |
+| affich_table | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | Affiche d'abord les moyens déployés sur un interventions puis les demandes supplémentaires |
+| affich_demande | bloc(moyens,demande,prevu,crm,secteur,dispo,statut,action) | passif | Affiche les moyens en attente d'une réponse du CODIS et les moyens acceptés |
 
 ### 2.3. Page demandes de moyens
 #### 2.3.1. Maquette
