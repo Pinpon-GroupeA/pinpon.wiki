@@ -9,11 +9,11 @@ TO DO
 
 # Structure de l'application React Native
 
-|   fichier    |   description    |
-|---    |:-:    |
-|       |       |
-|       |       |
-|       |       |
+|   dossier    |   fichier    |   description    |
+|---    |---    |:-:    |
+|       |       |       |
+|       |       |       |
+|       |       |       |
 
 
 # Structure du back drone
