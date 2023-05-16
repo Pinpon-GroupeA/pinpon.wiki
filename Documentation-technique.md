@@ -48,7 +48,7 @@ PS: l'url de la database est trouvable dans l'onglet database des paramètres.
 
 Cloner le projet github localement.
 Installer yarn ou npm pour récupérer les dépendances du projet github.
-Modifier le .env avec l'url et la clé annon de l'API (cf. paramètres sur le site).
+Modifier le .env avec l'url et la clé anon de l'API (cf. paramètres sur le site).
 
 ## Back drone
 
