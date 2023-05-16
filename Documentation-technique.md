@@ -6,14 +6,15 @@ TO DO
 
 ![structure](https://github.com/Pinpon-GroupeA/pinpon/assets/91788047/cbea686a-e4e6-40ee-83e6-2ff568a95c28)
 
+
 # Structure de l'application React Native
 
-TO DO
 |   fichier    |   description    |
 |---    |:-:    |
 |       |       |
 |       |       |
 |       |       |
+
 
 # Structure du back drone
 
