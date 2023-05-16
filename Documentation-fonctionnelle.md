@@ -140,7 +140,8 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 | close_circuit | btn_type | Clic        | Permet de mettre le circuit du drone en mode "fermé"            |
 | open_circuit  | btn_type | Clic        | Permet de mettre le circuit du drone en mode "ouvert"            |
 | suppr_circuit  | btn_suppr | Clic      | Permet de supprimer la totalité du trajet            |
-| prend_img    | N/A       | Passif      | |
+| prend_img    | N/A       | Passif      | A chaque marqueur du trajet, le drone prends une photo |
+| view_img    | marqueur       | Clic    | Redirection vers la page "galerie photo" pour voir les photos à l'endroit choisi |
 
 ### 2.5. Page galerie photo
 #### 2.5.1. Maquette
