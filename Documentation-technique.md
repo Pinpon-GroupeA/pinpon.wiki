@@ -9,11 +9,15 @@ TO DO
 
 # Structure de l'application React Native
 
-|   dossier    |   fichier    |   description    |
-|---    |---    |:-:    |
-|       |       |       |
-|       |       |       |
-|       |       |       |
+|   dossier     |   description    |
+|---    |:-:    |
+|   app    |   les pages de l'application    |
+|   components    |   les composants des pages de l'application    |
+|   constants    |   les constantes globales    |
+|   hooks    |   hooks customisés utilisés   |
+|   stores    |   stockage de l'état de l'aplication    |
+|   types    |   types customisés utilisés    |
+|   utils    |   fonctions pouvant être réutilisées    |
 
 
 # Structure du back drone
@@ -22,5 +26,5 @@ TO DO
 |---    |:-:    |
 |   drone_actions.py    |   toutes les actions réalisées par le drone    |
 |    supabase_handler.py   |   communication avec supabase    |
-|   utils.py    |   sous-fonctions utilisées dans drone_actions.py et supabase_handler.py    |
+|   utils.py    |   fonctions utilisées dans drone_actions.py et supabase_handler.py    |
 
