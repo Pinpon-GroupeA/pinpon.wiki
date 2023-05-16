@@ -124,15 +124,23 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.4.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     | btn_drone   | N/A  | Bouton | Bouton permettant de contrôler le drone           | Cliquable |
+| 2     | btn_trajet  | N/A  | Bouton | Bouton permettant de faire le trajet que va effectuer le drone           | Cliquable |
+| 3     | btn_type    | N/A  | Bouton | Bouton permettant de choisir de type de trajet du drone (ouvert ou fermé)           | Cliquable |
+| 4     | btn_suppr   | N/A  | Bouton | Bouton permettant de supprimer le trajet           | Cliquable |
+| 5     | carte       | N/A  |  Map   | Affiche la carte de l'opération       |    N/A    |
 #### 2.4.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+| start_drone | btn_drone  | Clic        | Démarre de drone et suit le trajet indiquer par l'utilisateur  |
+| stop_drone  | btn_drone  | Clic        | Arrête le drone et le fait rentré au point de lancement            |
+| edit_trajet | btn_trajet | Clic        | Permet de passer en mode éditeur afin de tracer le trajet du drone            |
+| disable_button | btn_trajet | Passif   | Désactive tous les autres bouton d'actions            |
+| edit_trajet_map | carte  | Clic        | Quand d'utilisateur est en mode éditeur clic sur la map afin de mettre un marqueur à l'endroit indiquer            |
+| close_circuit | btn_type | Clic        | Permet de mettre le circuit du drone en mode "fermé"            |
+| open_circuit  | btn_type | Clic        | Permet de mettre le circuit du drone en mode "ouvert"            |
+| suppr_circuit  | btn_suppr | Clic      | Permet de supprimer la totalité du trajet            |
+| prend_img    | N/A       | Passif      | |
 
 ### 2.5. Page galerie photo
 #### 2.5.1. Maquette
@@ -140,15 +148,13 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.5.2. Champs
 | index | id   | libellé | type | description | action |
 | ----- | ---- | ------- | ---- | ----------- | ------ |
-| 1     |      |         |      |             |        |
-| 2     |      |         |      |             |        |
-| 3     |      |         |      |             |        |
+| 1     | btn_back     | N/A        | Bouton     | Bouton permettant de revenir en arrière | Cliquable       |
+| 2     | img     | N/A        | Image     | Affiche une image prise à certaines coordonnées            | N/A       |
+| 3     | date     | N/A        | Texte     | Affiche sous l'image le jour et l'heure de la prise de la photo            | N/A       |
 #### 2.5.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
-|      |                   |             |             |
-|      |                   |             |             |
+| back | btn_back          | Clic        | Redirection à la page précédente, direction vers la page "Drone" |
 
 ### 2.6. Page vidéo
 #### 2.6.1. Maquette
@@ -160,7 +166,7 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 2.6.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-|      |                   |             |             |
+| direct_video | video     | passif      | Affichage de la vidéo 1 image/5 secondes            |
 
 ## 3. Côté CODIS
 ### 3.1. Page création d'intervention
@@ -181,8 +187,8 @@ https://www.figma.com/file/27KwL8whDfLw1TfqyeDyaW/projet-pompier?type=design&nod
 #### 3.1.3. Fonctionnalités
 | id   | champ actionable  | type action | description |
 | ---- | ----------------- | ----------- | ----------- |
-| suivant | btn_suiv       | clic        | (obligatoire) bouton permettant de valider la création d'une nouvelle intervention si le formulaire est complet            |
-| reinit  | btn_reinit     | clic        | (obligatoire) bouton permettant de réinitialiser le formulaire en vidant tous les champs texte            |
+| suivant | btn_suiv       | clic        | (obligatoire) bouton permettant de valider la création d'une nouvelle intervention si le formulaire est complet |
+| reinit  | btn_reinit     | clic        | (obligatoire) bouton permettant de réinitialiser le formulaire en vidant tous les champs texte |
 
 ### 3.2. Page moyens demandés
 #### 3.2.1. Maquette
