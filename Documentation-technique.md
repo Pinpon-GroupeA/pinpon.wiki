@@ -6,11 +6,20 @@ TO DO
 
 ![structure](https://github.com/Pinpon-GroupeA/pinpon/assets/91788047/cbea686a-e4e6-40ee-83e6-2ff568a95c28)
 
-# Structure de l'application React Nativ
+# Structure de l'application React Native
 
 TO DO
+|   fichier    |   description    |
+|---    |:-:    |
+|       |       |
+|       |       |
+|       |       |
 
 # Structure du back drone
 
-TO DO
+|   fichier    |   description    |
+|---    |:-:    |
+|   drone_actions.py    |   toutes les actions réalisées par le drone    |
+|    supabase_handler.py   |   communication avec supabase    |
+|   utils.py    |   sous-fonctions utilisées dans drone_actions.py et supabase_handler.py    |
 
