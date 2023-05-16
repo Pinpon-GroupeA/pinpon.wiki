@@ -1,6 +1,6 @@
 # Structure
 
-![structure](https://drive.google.com/open?id=1L1mKutbh_SJXi6nVQz004uwj0265ZKIP&usp=drive_copy))
+![structure](https://github.com/Pinpon-GroupeA/pinpon/assets/91788047/cbea686a-e4e6-40ee-83e6-2ff568a95c28)
 
 
 # Lancer l'application
