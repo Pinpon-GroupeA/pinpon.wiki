@@ -17,7 +17,7 @@ Modifier les environnements dans github
 ## Build de l'application
 
 Lancer un build de l'application (run workflow) en précisant dans le build (dernier paramètre) le supabase à utiliser.
-![build](https://github.com/Pinpon-GroupeA/pinpon/actions/workflows/build.yml)
+[build](https://github.com/Pinpon-GroupeA/pinpon/actions/workflows/build.yml)
 
 ## Lancer le drone
 
