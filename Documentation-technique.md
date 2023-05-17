@@ -19,6 +19,12 @@ Modifier les environnements dans github
 Lancer un build de l'application (run workflow) en précisant dans le build (dernier paramètre) le supabase à utiliser.
 ![build](https://github.com/Pinpon-GroupeA/pinpon/actions/workflows/build.yml)
 
+## Lancer le drone
+
+1. Lancer `git clone https://github.com/Pinpon-GroupeA/back-drone.git` sur la machine du drone
+2. Lancer `pip install -r requirements.txt`
+2. Lancer `supabase_handler.py`
+
 # Structure globale du projet
 
 ![structure](https://github.com/Pinpon-GroupeA/pinpon/assets/91788047/cbea686a-e4e6-40ee-83e6-2ff568a95c28)
@@ -64,9 +70,7 @@ Cloner le projet github localement.
 Installer yarn ou npm pour récupérer les dépendances du projet github.
 Modifier le .env avec l'url et la clé anon de l'API (cf. paramètres sur le site).
 
-## Back drone
-
-### Installation du simulateur
+### Installation du simulateur du drone
 
 > ⚠️ L'installation fonctionne seulement sur ubuntu et java 11
 
@@ -85,9 +89,3 @@ Modifier le .env avec l'url et la clé anon de l'API (cf. paramètres sur le sit
         `export PX4_HOME_LAT=48.115008`
 
 6. Lancer `make px4_sitl jmavsim` (fonctionne seulement avec java 11)
-
-### Lancement
-
-1. Lancer `git clone https://github.com/Pinpon-GroupeA/back-drone.git` sur la machine du drone
-2. Lancer `pip install -r requirements.txt`
-2. Lancer `supabase_handler.py`
