@@ -3,7 +3,7 @@
 ## Application avec les paramètres par défaut
 
 Récupérer l'APK dans les releases du projet github.
-![releases](https://github.com/Pinpon-GroupeA/pinpon/releases)
+[releases](https://github.com/Pinpon-GroupeA/pinpon/releases)
 
 Installer l'APK sur une tablette Android.
 
@@ -12,7 +12,7 @@ Lancer l'application.
 ## Si besoin de modifier les paramètres
 
 Modifier les environnements dans github 
-![env](https://github.com/Pinpon-GroupeA/pinpon/settings/environments)
+[env](https://github.com/Pinpon-GroupeA/pinpon/settings/environments)
 
 ## Build de l'application
 
