@@ -4,4 +4,4 @@
 
 **State management local:** Zustand
 
-**State management distant (autre que Supabase):** Tanstack Query
+**State management distant:** Tanstack Query
