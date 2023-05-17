@@ -70,7 +70,7 @@ Cloner le projet github localement.
 Installer yarn ou npm pour récupérer les dépendances du projet github.
 Modifier le .env avec l'url et la clé anon de l'API (cf. paramètres sur le site).
 
-### Installation du simulateur du drone
+## Installation du simulateur du drone
 
 > ⚠️ L'installation fonctionne seulement sur ubuntu et java 11
 
