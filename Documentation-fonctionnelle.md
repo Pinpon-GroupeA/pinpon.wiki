@@ -24,7 +24,7 @@
 | 2     | pwd         | mot de passe | texte  | (obligatoire) Champ texte permettant d'inscrire son mot de passe afin de se connecter | editable  |
 | 3     | btn_connect | connexion    | bouton | Bouton permettant de se connecter à l'application                                     | cliquable |
 
-#### 1.1.3. Fonctionnalités
+#### 1.1.4. Fonctionnalités
 
 | id      | champ actionable | type action | description                                                                        |
 | ------- | ---------------- | ----------- | ---------------------------------------------------------------------------------- |
@@ -40,7 +40,7 @@
 
 | COS | CODIS |
 | ----- | ----|
-| <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/9af311b5-fd5a-4831-b8e8-6498e74771bf" alt="COS intervention list" width="300" /> | <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/cb7a53e8-3f63-4115-a848-80778d391ef4" alt="CODIS intervention list" width="600" /> <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/45e5be96-55bf-4818-bd3a-6302fde5dbd1" alt="CODIS intervention list with swipe" width="600" /> | 
+| <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/9af311b5-fd5a-4831-b8e8-6498e74771bf" alt="COS intervention list" width="300" /> | <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/237d19c3-1d3d-4fe9-8efe-4e93a8d376f0" alt="CODIS intervention list" width="600" /> <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/45e5be96-55bf-4818-bd3a-6302fde5dbd1" alt="CODIS intervention list with swipe" width="600" /> | 
 
 
 #### 1.2.3. Champs
@@ -56,7 +56,7 @@
 | 6     | id             | N/A             | Texte        | Affiche l'id de l'intervention                                                                   | N/A       |
 | 7     | btn_crea_inter | (+)             | bouton       | (Pour CODIS) bouton permettant de créer de nouvelles interventions                               | cliquable |
 
-#### 1.2.3. Fonctionnalités
+#### 1.2.4. Fonctionnalités
 
 | id                   | champ actionnable                                    | type action | description                                                                                                                                                 |
 | -------------------- | ---------------------------------------------------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -75,7 +75,12 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234803132-e326665d-9e0b-4758-80b1-9307a46f99c9.png)
 
-#### 2.1.2. Champs
+#### 2.1.2. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/9e9fff24-6e56-4dfb-a835-566b2a23c29e" alt="COS map" width="600" />
+
+
+#### 2.1.3. Champs
 
 | index | id        | libellé           | type          | description                                    | action    |
 | ----- | --------- | ----------------- | ------------- | ---------------------------------------------- | --------- |
@@ -86,7 +91,7 @@
 | 5     | carte     | N/A               | Map           | Affiche la carte des opérations                | N/A       |
 | 6     | btn_lines | N/A               | Bouton        | Bouton permettant de tracer des lignes         | cliquable |
 
-#### 2.1.3. Fonctionnalités
+#### 2.1.4. Fonctionnalités
 
 | id               | champ actionable                         | type action   | description                                                                                                    |
 | ---------------- | ---------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------- |
@@ -111,7 +116,13 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234804247-4fb5fbb9-0e0d-4bd7-9775-13f8cc56ae7c.png)
 
-#### 2.2.2. Champs
+#### 2.2.2. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/0264edaa-1faa-4e72-a896-9548b43c5b21" alt="Means table" width="600" />
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/d0631cc5-f627-4539-8091-69c423737eaa" alt="Time confirmation" width="600" />
+
+
+#### 2.2.3. Champs
 
 | index | id            | libellé             | type   | description                                                                         | action    |
 | ----- | ------------- | ------------------- | ------ | ----------------------------------------------------------------------------------- | --------- |
@@ -124,7 +135,7 @@
 | 7     | action        | N/A                 | bouton | Bouton permettant de faire des actions en fonction du statut du moyen               | cliquable |
 | 8     | demande_moyen | demande de moyens   | bouton | bouton affichant un popup permettant de faire une demande de moyens supplémentaires | cliquable |
 
-#### 2.2.3. Fonctionnalités
+#### 2.2.4. Fonctionnalités
 
 | id             | champ actionable                                                  | type action | description                                                                                                         |
 | -------------- | ----------------------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------- |
@@ -140,7 +151,11 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234804370-310a6f2d-0430-4baf-a7f2-83e87cbc35e2.png)
 
-#### 2.3.2. Champs
+#### 2.3.3. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/95395a77-daad-486a-90ff-88789102dbb1" alt="Means request" width="600" />
+
+#### 2.3.3. Champs
 
 | index | id        | libellé                                | type   | description                                                                                | action    |
 | ----- | --------- | -------------------------------------- | ------ | ------------------------------------------------------------------------------------------ | --------- |
@@ -151,7 +166,7 @@
 | 5     | btn_moins | -                                      | Bouton | Bouton permettant d'enlever une demande supplémentaire pour le véhicule souhaité           | cliquable |
 | 6     | btn_envoi | Envoyer                                | Bouton | Bouton permettant de confirmer toutes les demandes supplémentaires pour tous les véhicules | cliquable |
 
-#### 2.3.3. Fonctionnalités
+#### 2.3.4. Fonctionnalités
 
 | id            | champ actionable | type action | description                                                          |
 | ------------- | ---------------- | ----------- | -------------------------------------------------------------------- |
@@ -165,7 +180,12 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234804618-53e98f8d-c4c6-483c-8c10-0f72294e3ce2.png)
 
-#### 2.4.2. Champs
+#### 2.4.2. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/59eb101a-3906-4b1b-93a3-4797980365bb" alt="drone" width="600" />
+
+
+#### 2.4.3. Champs
 
 | index | id         | libellé | type   | description                                                               | action    |
 | ----- | ---------- | ------- | ------ | ------------------------------------------------------------------------- | --------- |
@@ -175,7 +195,7 @@
 | 4     | btn_suppr  | N/A     | Bouton | Bouton permettant de supprimer le trajet                                  | Cliquable |
 | 5     | carte      | N/A     | Map    | Affiche la carte de l'opération                                           | N/A       |
 
-#### 2.4.3. Fonctionnalités
+#### 2.4.4. Fonctionnalités
 
 | id              | champ actionable | type action | description                                                                                             |
 | --------------- | ---------------- | ----------- | ------------------------------------------------------------------------------------------------------- |
@@ -196,7 +216,11 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234804723-bb0def17-cd2a-46eb-b7bf-323beea9a96d.png)
 
-#### 2.5.2. Champs
+#### 2.5.2. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/bf0fbd5b-39a9-49d7-a5b8-b8450bf757a8" alt="gallery" width="600" />
+
+#### 2.5.3. Champs
 
 | index | id       | libellé | type   | description                                                     | action    |
 | ----- | -------- | ------- | ------ | --------------------------------------------------------------- | --------- |
@@ -204,7 +228,7 @@
 | 2     | img      | N/A     | Image  | Affiche une image prise à certaines coordonnées                 | N/A       |
 | 3     | date     | N/A     | Texte  | Affiche sous l'image le jour et l'heure de la prise de la photo | N/A       |
 
-#### 2.5.3. Fonctionnalités
+#### 2.5.4. Fonctionnalités
 
 | id   | champ actionable | type action | description                                                      |
 | ---- | ---------------- | ----------- | ---------------------------------------------------------------- |
@@ -216,13 +240,17 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234804856-5a2e586d-518f-4eea-b215-54850fd3ec32.png)
 
-#### 2.6.2. Champs
+#### 2.6.2. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/ed177f16-215b-4dd6-98c4-24ab2d63a90a" alt="video" width="600" />
+
+#### 2.6.3. Champs
 
 | index | id    | libellé | type  | description                                     | action |
 | ----- | ----- | ------- | ----- | ----------------------------------------------- | ------ |
 | 1     | video | N/A     | video | Affichage vidéo de la caméra du drone en direct | N/A    |
 
-#### 2.6.3. Fonctionnalités
+#### 2.6.4. Fonctionnalités
 
 | id           | champ actionable | type action | description                              |
 | ------------ | ---------------- | ----------- | ---------------------------------------- |
@@ -236,7 +264,13 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234805333-6b8b91af-cbdd-4827-a3b3-b03bcc89f7e9.png)
 
-#### 3.1.2. Champs
+#### 3.1.2. Application
+
+| Intervention | Demande de moyens initiale |
+| ----- | ----|
+| <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/e87d6d20-fe8c-40ae-8fab-48a95ba1ae11" alt="Intervention creation" width="300" /> | <img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/0d7be3cf-2e63-4ed5-be49-ae6a0974a96c" alt="Initial means request" width="300" /> |
+
+#### 3.1.3. Champs
 
 | index | id         | libellé        | type     | description                                                             | action         |
 | ----- | ---------- | -------------- | -------- | ----------------------------------------------------------------------- | -------------- |
@@ -249,7 +283,7 @@
 | 7     | btn_suiv   | suivant        | Bouton   | Bouton permettant créer une nouvelle intervention                       | cliquable      |
 | 8     | btn_reinit | réinitialiser  | Bouton   | Bouton permettant réinitaliser tous les champs                          | cliquable      |
 
-#### 3.1.3. Fonctionnalités
+#### 3.1.4. Fonctionnalités
 
 | id      | champ actionable | type action | description                                                                                       |
 | ------- | ---------------- | ----------- | ------------------------------------------------------------------------------------------------- |
@@ -262,7 +296,11 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234805464-b3521d9b-d34b-40e9-883d-898969d74343.png)
 
-#### 3.2.2. Champs
+#### 3.2.2. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/39607ae4-cc10-48f9-900e-07ab819b95ef" alt="Requested means" width="600" />
+
+#### 3.2.3. Champs
 
 | index | id               | libellé | type   | description                                   | action    |
 | ----- | ---------------- | ------- | ------ | --------------------------------------------- | --------- |
@@ -273,7 +311,7 @@
 | 5     | CheckIcon_Button | N/A     | Bouton | Permet de valider la demande                  | Cliquable |
 | 6     | CloseIcon_Button | N/A     | Bouton | Permet de refuser la demande                  | Cliquable |
 
-#### 3.2.3. Fonctionnalités
+#### 3.2.4. Fonctionnalités
 
 | id       | champ actionable | type action | description                                               |
 | -------- | ---------------- | ----------- | --------------------------------------------------------- |
@@ -286,7 +324,11 @@
 
 ![image](https://user-images.githubusercontent.com/47176899/234805464-b3521d9b-d34b-40e9-883d-898969d74343.png)
 
-#### 3.3.2. Champs
+#### 3.3.2. Application
+
+<img src="https://github.com/Pinpon-GroupeA/pinpon/assets/44211215/5afaf034-ccb6-40dc-8fbb-60a17274b418" alt="All requested means" width="600" />
+
+#### 3.3.3. Champs
 
 | index | id               | libellé       | type   | description                                                 | action    |
 | ----- | ---------------- | ------------- | ------ | ----------------------------------------------------------- | --------- |
@@ -298,7 +340,7 @@
 | 6     | CheckIcon_Button | N/A           | Bouton | Permet de valider la demande                                | Cliquable |
 | 7     | CloseIcon_Button | N/A           | Bouton | Permet de refuser la demande                                | Cliquable |
 
-#### 3.3.3. Fonctionnalités
+#### 3.3.4. Fonctionnalités
 
 | id           | champ actionable   | type action | description                                                   |
 | ------------ | ------------------ | ----------- | ------------------------------------------------------------- |
