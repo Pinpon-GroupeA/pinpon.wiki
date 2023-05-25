@@ -2,27 +2,29 @@
 
 ## Application avec les paramètres par défaut
 
-Récupérer l'APK dans les releases du projet github.
+1. Récupérer l'APK dans les releases du projet github : 
 [releases](https://github.com/Pinpon-GroupeA/pinpon/releases)
 
-Installer l'APK sur une tablette Android.
+2. Installer l'APK sur une tablette Android.
 
-Lancer l'application.
+3. Lancer l'application.
 
-## Si besoin de modifier les paramètres
+## Modifier les paramètres (optionnel)
 
-Modifier les environnements dans github 
+Modifier les environnements dans github : 
 [env](https://github.com/Pinpon-GroupeA/pinpon/settings/environments)
 
 ## Build de l'application
 
-Lancer un build de l'application (run workflow) en précisant dans le build (dernier paramètre) le supabase à utiliser.
+Lancer un build de l'application (run workflow) en précisant dans le build (dernier paramètre) le supabase à utiliser : 
 [build](https://github.com/Pinpon-GroupeA/pinpon/actions/workflows/build.yml)
 
 ## Lancer le drone
 
 1. Lancer `git clone https://github.com/Pinpon-GroupeA/back-drone.git` sur la machine du drone
+
 2. Lancer `pip install -r requirements.txt`
+
 2. Lancer `supabase_handler.py`
 
 # Structure globale du projet
@@ -53,10 +55,13 @@ Lancer un build de l'application (run workflow) en précisant dans le build (der
 
 ## Base de données
 
-Utiliser https://app.supabase.com/ .
-Créer une organisation.
-Créer un projet.
-Importer le dump (fichier dump.sql) dans la base de données avec la commande (depuis le dossier où se situe dump.sql) :
+1. Utiliser https://app.supabase.com/ .
+
+2. Créer une organisation.
+
+3. Créer un projet.
+
+4. Importer le dump (fichier dump.sql) dans la base de données avec la commande (depuis le dossier où se situe dump.sql) :
 
 ```
 psql -h [url database] -p 5432 -d postgres -U postgres < dump.sql
@@ -66,13 +71,16 @@ PS: l'url de la database est trouvable dans l'onglet database des paramètres.
 
 ## Application React Native
 
-Cloner le projet github localement.
-Installer yarn ou npm pour récupérer les dépendances du projet github.
-Modifier le .env avec l'url et la clé anon de l'API (cf. paramètres sur le site).
+1. Cloner le projet github localement. `git clone https://github.com/Pinpon-GroupeA/pinpon.git`
+
+2. Installer yarn ou npm pour récupérer les dépendances du projet github.
+
+3. Modifier le .env avec l'url et la clé anon de l'API (cf. paramètres sur le site).
+
 
 ## Installation du simulateur du drone
 
-> ⚠️ L'installation fonctionne seulement sur ubuntu et java 11
+> ⚠️ L'installation fonctionne seulement sur Ubuntu et java 11
 
 1. Installer QGroundControl: https://docs.qgroundcontrol.com/master/en/getting_started/download_and_install.html
 
@@ -85,7 +93,9 @@ Modifier le .env avec l'url et la clé anon de l'API (cf. paramètres sur le sit
 5. Dans un terminal
     * Aller au dossier PX4-Autopilot
     * Lancer ceci pour initialiser le simulateur localisé à l'ISTIC : 
-        `export PX4_HOME_LON=-1.638537`
-        `export PX4_HOME_LAT=48.115008`
+``` 
+export PX4_HOME_LON=-1.638537 
+export PX4_HOME_LAT=48.115008
+```     
 
 6. Lancer `make px4_sitl jmavsim` (fonctionne seulement avec java 11)
