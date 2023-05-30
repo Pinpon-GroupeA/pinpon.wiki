@@ -20,8 +20,8 @@
 
 | index | id          | libellé      | type   | description                                                                           | action    |
 | ----- | ----------- | ------------ | ------ | ------------------------------------------------------------------------------------- | --------- |
-| 1     | id          | identifiant  | texte  | (obligatoire) Champ texte permettant d'inscrire son identifiant afin de se connecter  | editable  |
-| 2     | pwd         | mot de passe | texte  | (obligatoire) Champ texte permettant d'inscrire son mot de passe afin de se connecter | editable  |
+| 1     | id          | identifiant  | texte  | (obligatoire) Champ texte permettant d'inscrire son identifiant afin de se connecter  | éditable  |
+| 2     | pwd         | mot de passe | texte  | (obligatoire) Champ texte permettant d'inscrire son mot de passe afin de se connecter | éditable  |
 | 3     | btn_connect | connexion    | bouton | Bouton permettant de se connecter à l'application                                     | cliquable |
 
 #### 1.1.4. Fonctionnalités
@@ -60,12 +60,12 @@
 
 | id                   | champ actionnable                                    | type action | description                                                                                                                                                 |
 | -------------------- | ---------------------------------------------------- | ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| direct_demandes      | voir_demandes                                        | clic        | En tant que CODIS, rediction vers "Page demandes page"                                                                                                      |
-| direct_inter         | bloc(lieu, date, nb_demande, statut, type_inter, id) | clic        | Rediction vers "Page carte" pour COS et "Page moyens demandés" pour CODIS                                                                                   |
+| direct_demandes      | voir_demandes                                        | clic        | En tant que CODIS, redirection vers "Page demandes page"                                                                                                      |
+| direct_inter         | bloc(lieu, date, nb_demande, statut, type_inter, id) | clic        | Redirection vers "Page carte" pour COS et "Page moyens demandés" pour CODIS                                                                                   |
 | crea_inter           | btn_crea_inter                                       | clic        | En tant que CODIS, affiche la modal de création d'intervention                                                                                              |
 | mise_evid_inter      | nb_demande                                           | passif      | En tant que CODIS, pastille de notification s'affiche si l'intervention à fait au moins une demande                                                         |
 | prio_inter           | bloc(lieu, date, nb_demande, statut, type_inter, id) | passif      | En tant que CODIS, les interventions avec le plus de demandes de moyens sont affichées en priorité, puis les interventions sont triées par date de création |
-| direct_tous_demandes | voir_demandes                                        | clic        | En tant que CODIS, rediction vers "Page toutes demandes page"                                                                                               |
+| direct_tous_demandes | voir_demandes                                        | clic        | En tant que CODIS, redirection vers "Page toutes demandes page"                                                                                               |
 
 ## 2. Côté COS
 
@@ -96,7 +96,7 @@
 | id               | champ actionable                         | type action   | description                                                                                                    |
 | ---------------- | ---------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------- |
 | affiche_couleurs | couleurs                                 | Clic          | Permet de sélectionner une couleur afin de désigner un type de problème                                        |
-| place_symboles   | bloc(actions, sources, moyens), carte    | Clic and clic | Permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut      |
+| place_symboles   | bloc(actions, sources, moyens), carte    | Clic          | Permet de sélectionner un symbole et de le déposer sur la carte, pour l'instant pas de couleur par défaut      |
 | points_eau       | carte                                    | Passif        | La carte affiche sous forme de point bleu les accès d'eau                                                      |
 | details_eau      | carte                                    | Clic          | Si clique sur un point bleu (accès d'eau) affiche les détails du point d'eau                                   |
 | synchro          | carte                                    | Passif        | Lorsque 2 COS se connectent à la même intervention, les informations concernant la carte sont synchrones.      |
@@ -105,9 +105,9 @@
 | draw_lines       | btn_lines                                | Clic          | Change le mode, afin de dessiner des lignes sur la carte ou non                                                |
 | moyen_dispo      | moyens                                   | Passif        | Affiche les moyens accepté et non placé sur la carte                                                           |
 | moyen_heure      | moyens                                   | Clic          | Affiche une modal permettant de modifier les heures du moyen                                                   |
-| synchro_tableau  | moyens                                   | Passif        | Si modification des heures d'arrivée du moyen sur la map, se mets à jour automatique sur le tableau des moyens |
-| trait_plein      | moyens                                   | Passif        | Passe l'affichage du moyen de tierté en plein sur le moyen est arrivé sur site                                 |
-| suppr_lines      | lines                                    | Clic          | Si clique sur les lignes dans la map (grâce à btn_lines) permet de supprimer les lignes                        |
+| synchro_tableau  | moyens                                   | Passif        | Si modification des heures d'arrivée du moyen sur la carte, se mets à jour automatique sur le tableau des moyens |
+| trait_plein      | moyens                                   | Passif        | Passe l'affichage du moyen de tireté en plein sur le moyen est arrivé sur site                                 |
+| suppr_lines      | lines                                    | Clic          | Si clique sur les lignes dans la carte (grâce à btn_lines) permet de supprimer les lignes                        |
 | maj_couleur      | couleurs                                 | Clic          | Mets à jour la couleur des moyens, actions et sources en fonction de la couleur choisi                         |
 
 ### 2.2. Page tableau des moyens
@@ -139,7 +139,7 @@
 
 | id             | champ actionable                                                  | type action | description                                                                                                         |
 | -------------- | ----------------------------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------------------- |
-| direct_demande | demande_moyen                                                     | clic        | redirection vers la modal "demande de moyens"                                                                       |
+| direct_demande | demande_moyen                                                     | clic        | Redirection vers la modal "demande de moyens"                                                                       |
 | suppr_demande  | action                                                            | clic        | Si le statut de la demande est "en attente" affiche une croix permettant d'annuler une demande en cours             |
 | edit_demande   | action                                                            | clic        | Si le statut de la demande est "accepté" affiche un crayon permettant de modifier les dates (crm, secteur et dispo) |
 | affich_table   | bloc(moyens, demande, prevu, crm, secteur, dispo, statut, action) | passif      | Affiche d'abord les moyens déployés sur un interventions puis les demandes supplémentaires                          |
@@ -203,7 +203,7 @@
 | stop_drone      | btn_drone        | Clic        | Arrête le drone et le fait rentré au point de lancement                                                 |
 | edit_trajet     | btn_trajet       | Clic        | Permet de passer en mode éditeur afin de tracer le trajet du drone                                      |
 | disable_button  | btn_trajet       | Passif      | Désactive tous les autres bouton d'actions                                                              |
-| edit_trajet_map | carte            | Clic        | Quand l'utilisateur est en mode éditeur clic sur la map afin de mettre un marqueur à l'endroit indiquer |
+| edit_trajet_map | carte            | Clic        | Quand l'utilisateur est en mode éditeur clique sur la carte afin de mettre un marqueur à l'endroit indiqué |
 | close_circuit   | btn_type         | Clic        | Permet de mettre le circuit du drone en mode "fermé"                                                    |
 | open_circuit    | btn_type         | Clic        | Permet de mettre le circuit du drone en mode "ouvert"                                                   |
 | suppr_circuit   | btn_suppr        | Clic        | Permet de supprimer la totalité du trajet                                                               |
@@ -230,7 +230,7 @@
 
 #### 2.5.4. Fonctionnalités
 
-| id   | champ actionable | type action | description                                                      |
+| id   | champ actionnable| type action | description                                                      |
 | ---- | ---------------- | ----------- | ---------------------------------------------------------------- |
 | back | btn_back         | Clic        | Redirection à la page précédente, direction vers la page "Drone" |
 
@@ -248,13 +248,13 @@
 
 | index | id    | libellé | type  | description                                     | action |
 | ----- | ----- | ------- | ----- | ----------------------------------------------- | ------ |
-| 1     | video | N/A     | video | Affichage vidéo de la caméra du drone en direct | N/A    |
+| 1     | vidéo | N/A     | vidéo | Affichage vidéo de la caméra du drone en direct | N/A    |
 
 #### 2.6.4. Fonctionnalités
 
-| id           | champ actionable | type action | description                              |
+| id           | champ actionnable| type action | description                              |
 | ------------ | ---------------- | ----------- | ---------------------------------------- |
-| direct_video | video            | passif      | Affichage de la vidéo 1 image/5 secondes |
+| direct_video | vidéo            | passif      | Affichage de la vidéo 1 image/5 secondes |
 
 ## 3. Côté CODIS
 
@@ -274,14 +274,14 @@
 
 | index | id         | libellé        | type     | description                                                             | action         |
 | ----- | ---------- | -------------- | -------- | ----------------------------------------------------------------------- | -------------- |
-| 1     | dangers    | type de danger | Dropdown | Champ texte permettant sélectionner le type de danger de l'intervention | selectionnable |
-| 2     | rue        | rue            | Texte    | Champ texte permettant d'inscrire la rue de l'intervention              | editable       |
-| 3     | cp         | code postal    | Texte    | Champ texte permettant d'inscrire le code postal de l'intervention      | editable       |
-| 4     | ville      | ville          | Texte    | Champ texte permettant d'inscrire la ville de l'intervention            | editable       |
-| 5     | lat        | latitude       | Texte    | Champ texte permettant d'inscrire la latitude de l'intervention         | editable       |
-| 6     | long       | longitude      | Texte    | Champ texte permettant d'inscrire la longitude de l'intervention        | editable       |
+| 1     | dangers    | type de danger | Dropdown | Champ texte permettant sélectionner le type de danger de l'intervention | sélectionnable |
+| 2     | rue        | rue            | Texte    | Champ texte permettant d'inscrire la rue de l'intervention              | éditable       |
+| 3     | cp         | code postal    | Texte    | Champ texte permettant d'inscrire le code postal de l'intervention      | éditable       |
+| 4     | ville      | ville          | Texte    | Champ texte permettant d'inscrire la ville de l'intervention            | éditable       |
+| 5     | lat        | latitude       | Texte    | Champ texte permettant d'inscrire la latitude de l'intervention         | éditable       |
+| 6     | long       | longitude      | Texte    | Champ texte permettant d'inscrire la longitude de l'intervention        | éditable       |
 | 7     | btn_suiv   | suivant        | Bouton   | Bouton permettant créer une nouvelle intervention                       | cliquable      |
-| 8     | btn_reinit | réinitialiser  | Bouton   | Bouton permettant réinitaliser tous les champs                          | cliquable      |
+| 8     | btn_reinit | réinitialiser  | Bouton   | Bouton permettant réinitialiser tous les champs                         | cliquable      |
 
 #### 3.1.4. Fonctionnalités
 
@@ -347,4 +347,4 @@
 | affich_inter | bloc(adress, date) | Passif      | Affiche en priorité les interventions par la date de création |
 | accepter     | CheckIcon_Button   | Clic        | Permet de valider la demande pour le véhicule en question     |
 | refuser      | CloseIcon_Button   | Clic        | Permet de refuser la demande pour le véhicule en question     |
-| direct_inter | voir_inter         | clic        | Rediction vers "Page liste interventions"                     |
+| direct_inter | voir_inter         | clic        | Redirection vers "Page liste interventions"                     |
